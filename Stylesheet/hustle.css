@@ -1,0 +1,104 @@
+*{
+    border-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(237, 234, 230);
+    padding: 20px;
+}
+.G-container{
+    background-color: rgb(237, 234, 230);
+    position: relative;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* heading text */
+h1{text-align: left; font-size: 42px;}
+.line{
+    position: absolute;
+    text-align: left; 
+    font-size: 20px; 
+    top: 30px;
+    margin-left: 550px;
+}
+
+/* wrapping all contents inside the grid-container*/
+.grid-container >div{
+    background-color:  #fff;
+    padding: 20px;
+    border-radius: 15px;
+    position: relative;
+    min-height: 200px; /* equal height */
+}
+
+/* positioning the images inside the card-grid */
+.grid-container >div img{
+    position: absolute;  
+}
+.card-grid1 img{top: 20px; right: 20px; width: 200px; } 
+.card-grid2 img{top: 20px; right: 20px; width: 200px; } 
+.card-grid5 img{top: 20px; right: 20px; width: 300px; }
+.card-grid3 img{bottom: ; right: 20px; width: 150px;} 
+.card-grid4 img{bottom: 20px; right: 20px; width: 150px;}
+.card-grid6 img{bottom: ; right: 2px; width: 150px;}
+
+/* Grid-container */
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    position: relative;
+    overflow: hidden;
+
+    margin: auto;
+    max-width: 900px; /* I want it at center of page */
+    margin: 40px auto; /* places it at center horizonatlly */
+}
+
+/*  Text-position for card-grid1, card-grid2, .card-grid5*/
+.card-grid1, .card-grid2, .card-grid5{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+/*  Text-position for card-grid3, card-grid4, .card-grid6*/
+.card-grid3, .card-grid4, .card-grid6{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+h2, h3, p{ text-align: left;}
+h2{font-size: 30px}
+h3{font-size: 20px;}
+
+p{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 13px;
+}
+
+h2, h3{
+    line-height: 1.5;
+    left: 10px;
+    bottom: 10px;
+}
+/* stretching of card-grid */
+.card-grid1{
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+
+.card-grid2{
+    grid-column-start: 2;
+    grid-column-end: 4;
+}
+
+.card-grid5{
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
